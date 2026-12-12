@@ -5,7 +5,6 @@
 
 ## Codes
 
-### Normal Mode
 | Section             | Length |
 | -                   | -      |
 | opcode              | 6b     |
@@ -16,12 +15,21 @@
 | execution condition | 4b     |
 | immediate space     | 8b     |
 
+A diagram:
+```
+opcode  imm flags  loc 'o'  loc 'a'  loc 'b'  exe flags  immediate
+   │        │         │        │        │         │          │    
+   └──────┐ └─────┐   │       ┌┘    ┌───┘  ┌──────┘ ┌────────┘    
+         ┌┴─────┐┌┴─┐┌┴───┐┌──┴─┐┌──┴─┐┌───┴┐┌──────┴─┐           
+         │XXXXXX││AB││LLLL││LLLL││LLLL││4321││IIIIIIII│           
+         └6─────┘└2─┘└4───┘└4───┘└4───┘└4───┘└8───────┘           
+```
+
 ## Opcode
-For a full list of opcodes, see opcodes.csv.
-In it, opcodes are shown like this- ADD(I). This corresponds to an add in immediate mode. Otherwise there is no mark
+The opcode defines the operation that the cpu is executing. FOr a full chart based on the 3-bit mode and 3-bit code, see ***operations.md***
 
 ## Immediates
-Each bit of the immediate flags denotes whether the A or B bus (or both, or neither) is replaced by the immediate in the "immediate space"
+The immediate flags are 2 bits and are very straightforward.
 
 ## Locations
 Each location code is 4 bits - the last three bits stand for one of the registers while the first bit decides whether to use the value in that register, or in the memory location pointed to by that value. See a chart in ***locations.md***
