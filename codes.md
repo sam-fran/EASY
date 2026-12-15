@@ -1,7 +1,7 @@
 # The "***EASY***" architecture
 
 32-bit fixed width instructions<br>
-16-bit math
+8-bit math
 
 ## Codes
 
