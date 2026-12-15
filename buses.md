@@ -2,11 +2,11 @@
 
 There are three main buses: A, B, and OUT (or O)
 
-Buses go through a lot of processing before reaching the ALU, COND, and other chips.
+Buses go through a lot of processing before reaching the ALU.
 
-A and B first go through multiplexers that replace them with the immediate if necessary and then the circuit described in ***locations.md*** to either use them as they are or as memory locations. This has the added bonus of being able to use an immediate memory location.
+A and B first go through multiplexers that replace them with the immediate if necessary and then a circuit to either use them as they are or as memory locations. This has the added bonus of being able to use an immediate memory location.
 
-Since some operations don't update memory, there is a signal that deciced if OUT updates the registers.
+Since some operations don't update memory, there is a signal that decides if OUT updates the registers.
 
 A diagram (this took a LONG time, I made it by hand):
 

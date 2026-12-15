@@ -1,5 +1,5 @@
-# The "EASY" archetecture
+# The "EASY" architecture
 
-This is my third completely-made-by-myself cpu, with more features than all my other ones.
+This is my third completely-made-by-myself CPU, with more features than all my other ones.
 
-For specifications, go to ***spec.md***
+For specifications, go to ***codes.md***

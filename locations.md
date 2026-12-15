@@ -1,6 +1,4 @@
-Locations are described like this:
-
-The last three bits give the location of a register.
+Locations are fairly simple:
 
 | Bits | Meaning |
 | ---- | ------- |
@@ -13,8 +11,6 @@ The last three bits give the location of a register.
 | 0110 | r6      |
 | 0111 | r7      |
 
-The first bit decides if it should be kept the way it is or switched with the memory value at the address it points to.
-
-Keep in mind that if that bus's immediate is on, the immediate overwrites the value from the registers and either goes straight out or into the memory, depending on that fourth bit.
+In the opcodes, however, there are flags to change the A, B, or O location to the memory location it points to. This is somewhat confusing though, as it is after immediates
 
 See more in ***buses.md***
